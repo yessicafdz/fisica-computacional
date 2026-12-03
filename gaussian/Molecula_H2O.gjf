@@ -1,0 +1,10 @@
+%mem=800MB
+%mproc=1
+#N B3LYP/STO-3G scf(maxcycle=300) Opt=tight Symm=loose Pop=Full gfinput
+
+Calculo de optimizacion del H2O usando una base simple zeta
+
+0,1
+O -0.464 0.177 0.0
+H -0.464 1.137 0.0
+H 0.441 -0.143 1.0

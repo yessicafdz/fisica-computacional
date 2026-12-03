@@ -1,0 +1,13 @@
+# Salidas de los programas
+resultados.txt
+eigenvalores_*.txt
+*.out
+*.log
+*.chk
+pozo_finito
+pozo_finito.exe
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
